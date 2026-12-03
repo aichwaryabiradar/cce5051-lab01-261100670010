@@ -7,11 +7,11 @@ How to fill this in
 - "What happened and why" must be in your own words: 2–5 sentences that explain, not describe.
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- e.g. https://github.com/<user>/cce5051-lab01-<id> -->
-- **Final commit:** TODO  <!-- `git log -1 --format=%H` of your last commit -->
-- **Git version:** TODO  <!-- `git --version` on the lab machine -->
+- **Name:** Aishwarya S Biradar
+- **ID:** 261100670010
+- **Repository:** https://github.com/aichwaryabiradar/cce5051-lab01-261100670010
+- **Final commit:** f7fbb324621c4a1ca5b6ffda99885bbf9e95593e
+- **Git version:** 2.56.0
 
 ---
 
@@ -20,12 +20,21 @@ How to fill this in
 **Conflicted `team.md` (with diff3 markers):**
 
 ```text
-TODO
+# Team
+
+<<<<<<< ours
+Lead: Ravi
+||||||| base
+Lead: TBD
+=======
+Lead: Asha
+>>>>>>> theirs
+Repo: cce5051
 ```
 
-**What base / ours / theirs represented here:** TODO
+**What base / ours / theirs represented here:** Base represents the common ancestor version before the branches diverged, where the lead was TBD. Ours represents the current main branch, where Ravi was set as the lead. Theirs represents the feature/lead branch, where Asha was set as the lead. Both branches modified the same line, resulting in a merge conflict.
 
-**What `git merge --abort` restored and why it was safe:** TODO
+**What `git merge --abort` restored and why it was safe:** git merge --abort cancels an ongoing merge and restores the working tree and staging area to their state before the merge started. It was safe because the working tree was clean before starting the merge, so there were no uncommitted changes to lose.
 
 ## Exercise 2 · Multi-file conflicts
 
